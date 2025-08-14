@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   doc-preview-pr:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: elastic/docs/.github/actions/docs-preview@master
         with:
